@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-label="Footer Wave">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .wave1 { animation: shift1 6s ease-in-out infinite alternate; }
+    .wave2 { animation: shift2 8s ease-in-out infinite alternate; }
+    @keyframes shift1 { from { transform: translateX(-20px); } to { transform: translateX(20px); } }
+    @keyframes shift2 { from { transform: translateX(20px); } to { transform: translateX(-20px); } }
+  </style>
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="50%" stop-color="#ff3b30" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0.5" y="0.5" width="879" height="95" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="880" height="96" fill="#09090b"/>
+    <path class="wave1" d="M -40 62 Q 180 20 440 58 T 920 52 L 920 110 L -40 110 Z" fill="url(#waveGrad)"/>
+    <path class="wave2" d="M -40 72 Q 220 34 460 68 T 920 64 L 920 110 L -40 110 Z" fill="#ff3b30" fill-opacity="0.14"/>
+    <text x="440" y="44" text-anchor="middle" fill="#e4e4e7" font-size="11.5" letter-spacing="2" class="mono">CRAFTED WITH CODE &amp; MOTION BY DEBANGSHU SINHA</text>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="95" rx="14" fill="none" stroke="#27272a"/>
+</svg>

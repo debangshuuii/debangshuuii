@@ -19,26 +19,20 @@
 
 <br /><br />
 
-<!-- ================= CRAFT & FOCUS ================= -->
+<!-- ================= FEATURED BUILDS (CLICKABLE CARDS) ================= -->
 
-### `// WHAT I CRAFT`
+### `// FEATURED BUILDS`
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b>⚡ Frontend Engineering</b><br /><br />
-      Architecting fast, type-safe, responsive web apps with <b>TypeScript</b>, <b>React</b>, and <b>Tailwind CSS</b>.
-    </td>
-    <td width="33%" valign="top">
-      <b>🎨 UI/UX &amp; Motion</b><br /><br />
-      Designing high-fidelity prototypes in <b>Figma</b> and translating them into fluid, kinetic interfaces.
-    </td>
-    <td width="33%" valign="top">
-      <b>🧊 Blender 3D &amp; Canvas</b><br /><br />
-      Exploring 3D scenes, spatial aesthetics, and interactive HTML5/Canvas experiences that feel alive.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/debangshuuii/Synapse"><img src="./assets/card-synapse.svg" width="49%" alt="Synapse" /></a>
+  <a href="https://github.com/debangshuuii/GhostTRACE"><img src="./assets/card-ghosttrace.svg" width="49%" alt="GhostTRACE" /></a>
+  <br />
+  <a href="https://github.com/debangshuuii/PROOFix"><img src="./assets/card-proofix.svg" width="49%" alt="PROOFix" /></a>
+  <a href="https://github.com/debangshuuii/Sahay"><img src="./assets/card-sahay.svg" width="49%" alt="Sahay" /></a>
+  <br />
+  <a href="https://github.com/debangshuuii/DraWILD"><img src="./assets/card-drawild.svg" width="49%" alt="DraWILD" /></a>
+  <a href="https://github.com/debangshuuii/LANDSLIDE-DETECTOR1"><img src="./assets/card-landslide.svg" width="49%" alt="LANDSLIDE-DETECTOR1" /></a>
+</p>
 
 <br />
 
@@ -49,21 +43,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,tailwind,nodejs,figma,blender,git,github,vscode&theme=dark" alt="Tech Arsenal" />
 </p>
-
-<br />
-
-<!-- ================= FEATURED BUILDS ================= -->
-
-### `// FEATURED BUILDS`
-
-| Build | Stack | Focus |
-| :--- | :--- | :--- |
-| [**Synapse**](https://github.com/debangshuuii/Synapse) | `Full-Stack` | Recent flagship build |
-| [**GhostTRACE**](https://github.com/debangshuuii/GhostTRACE) | `TypeScript` | Tracing &amp; security platform |
-| [**PROOFix**](https://github.com/debangshuuii/PROOFix) | `TypeScript` | Verification &amp; developer tooling |
-| [**Sahay**](https://github.com/debangshuuii/Sahay) | `TypeScript` | Assistive web application |
-| [**DraWILD**](https://github.com/debangshuuii/DraWILD) | `TypeScript` | Interactive canvas &amp; fluid UI |
-| [**LANDSLIDE-DETECTOR1**](https://github.com/debangshuuii/LANDSLIDE-DETECTOR1) | `TypeScript` | Early-warning hazard detection |
 
 <br />
 
@@ -95,6 +74,8 @@
   </a>
 </p>
 
-<sub><i>"Clean code, pixel-perfect aesthetics, and seamless user experiences." — Debangshu Sinha</i></sub>
+<br />
+
+<img src="./assets/footer-wave.svg" alt="Crafted by Debangshu Sinha" width="100%" />
 
 </div>

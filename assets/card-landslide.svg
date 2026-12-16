@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="126" viewBox="0 0 430 126" role="img" aria-label="LANDSLIDE-DETECTOR1">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .shimmer { animation: slide 4.8s ease-in-out infinite; }
+    @keyframes slide {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="429" height="125" rx="12" fill="#111114" stroke="#27272a"/>
+  <line x1="20" y1="0.5" x2="110" y2="0.5" stroke="#ef4444" stroke-width="2" class="shimmer"/>
+
+  <text x="22" y="28" fill="#71717a" font-size="10.5" letter-spacing="1.2" class="mono">06 // REPOSITORY</text>
+  <text x="404" y="29" text-anchor="end" fill="#ef4444" font-size="15" font-weight="700" class="sans">↗</text>
+
+  <text x="22" y="58" fill="#fafafa" font-size="20" font-weight="700" class="sans">LANDSLIDE-DETECTOR1</text>
+  <text x="22" y="81" fill="#a1a1aa" font-size="12.5" class="sans">Early-warning geospatial hazard detection system.</text>
+
+  <circle cx="27" cy="104" r="4" fill="#ef4444"/>
+  <text x="38" y="108" fill="#d4d4d8" font-size="11" class="mono">TypeScript</text>
+  <text x="404" y="108" text-anchor="end" fill="#71717a" font-size="10.5" class="mono">github.com/debangshuuii</text>
+</svg>
