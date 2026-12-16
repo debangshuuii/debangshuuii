@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370" role="img" aria-label="debangshuuii terminal stats">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .ascii-row {
+      animation: rowReveal 0.8s ease-out both;
+    }
+    @keyframes rowReveal {
+      from { opacity: 0.15; fill: #39d353; }
+      to { opacity: 0.92; fill: #e6edf3; }
+    }
+    .bar {
+      transform-box: fill-box;
+      transform-origin: bottom;
+      animation: barGrow 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    @keyframes barGrow {
+      from { transform: scaleY(0.1); opacity: 0.3; }
+      to { transform: scaleY(1); opacity: 1; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="879" height="369" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <line x1="1" y1="36" x2="879" y2="36" stroke="#21262d"/>
+
+  <!-- macOS Terminal Dots -->
+  <circle cx="22" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="440" y="22" text-anchor="middle" fill="#8b949e" font-size="12" class="mono">script.sh — debangshuuii@github</text>
+
+  <!-- Left Panel: ASCII Portrait Frame -->
+  <rect x="18" y="48" width="378" height="302" rx="8" fill="#090c10" stroke="#21262d"/>
+  <text x="28" y="70.0" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.00s">...::....=.   ..  ..    .   ..   .......:::::--+::</text>
+  <text x="28" y="80.6" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.04s">.  .....:-   ... :.            ......::--===+*#@+-</text>
+  <text x="28" y="91.2" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.08s">     . .::  ..  -:- .      .   .....:::--==+#%%@#+</text>
+  <text x="28" y="101.8" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.12s">    .   -:  .....-       ..    . ...:::--=+#%*=@*+</text>
+  <text x="28" y="112.4" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.16s">      ..:: . .....  .    .... .......:::-==+=::@#*</text>
+  <text x="28" y="123.0" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.20s">+=:   ..::  ..... . ...::-==-=--. ..::::-==*+-:@%-</text>
+  <text x="28" y="133.6" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.24s">*#@#++==#-... . . ---:.-=::--=**=::.::---==+#+-@%=</text>
+  <text x="28" y="144.2" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.28s">:.-*+*+++:......-=:.=-:::. -:.-**==-.:::--==*#+@#=</text>
+  <text x="28" y="154.8" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.32s">.:. :..::....:.=-+:=:-::.-..:. :=-*%*.::--==+**@#:</text>
+  <text x="28" y="165.4" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.36s">... .. .-. ....-..---.-.=@-..+=-...-#@:::--=+++@%-</text>
+  <text x="28" y="176.0" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.40s">. .... .::....:- @@*@@%@@@@@%=%:-.:..**-:--====@*=</text>
+  <text x="28" y="186.6" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.44s">.  .   ..:....:.@@@*@@%@#=@@+-:-=.::-*=::::----%+:</text>
+  <text x="28" y="197.2" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.48s">....  ..:.... :.+@@:-::==-+@#%+*:---:=-=-* =:-:+:.</text>
+  <text x="28" y="207.8" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.52s">:.... . :. . ...:*%#*------=@@@@@:= .:--=*#+=::=::</text>
+  <text x="28" y="218.4" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.56s">... . ..:...  :..@@+===---:.:+@@##. ....#*@=- .-::</text>
+  <text x="28" y="229.0" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.60s">.. .  . ::..  .:@@===#%=-:-==*@@*.....  =*+:==:-:.</text>
+  <text x="28" y="239.6" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.64s">...  .  ::.    +@---@=+@@*=+=%#-:. ...#%*:=:.-+-: </text>
+  <text x="28" y="250.2" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.68s">..... . ... . .@#:-.*%*#@@@%@%=... . #@--++*:::::.</text>
+  <text x="28" y="260.8" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.72s">. ..    .:.:::@@::--=##=:=***:.: %%%#%-.%:-+%-. ::</text>
+  <text x="28" y="271.4" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.76s">.   .:::--::.#%+-*:+#%===. . . :@@:::::@+#-.*%+...</text>
+  <text x="28" y="282.0" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.80s"> ..-=-:::... .#%@@#=*+  -+--==:-.::--=-:%*.+=:#=..</text>
+  <text x="28" y="292.6" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.84s">.-=:.. .  .:..  *%%@#: -.+--:: .#*-::==*:*@*--:*.:</text>
+  <text x="28" y="303.2" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.88s">...    .. :.-..+%@=@@.-:=   .... #*#==@@@*::...=+:</text>
+  <text x="28" y="313.8" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.92s"> -... ..   -.=-%@=@@.-:=    ...  .::-:.*-......:::</text>
+  <text x="28" y="324.4" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:0.96s">..: . ..    -.%@-@@.+:=  .  ...... :=-%=:==-:::...</text>
+  <text x="28" y="335.0" fill="#e6edf3" font-size="9.5" xml:space="preserve" class="mono ascii-row" style="animation-delay:1.00s">..:   .. .  .-.@-@:+:=      .....:::.::=::==-::::.</text>
+  <text x="30" y="340" fill="#39d353" font-size="11" class="mono">$ whoami → DEBANGSHU</text>
+
+  <!-- Right Top: Stat Cards -->
+  
+  <g transform="translate(415, 58)">
+    <rect width="208" height="56" rx="7" fill="#161b22" stroke="#21262d"/>
+    <text x="14" y="21" fill="#8b949e" font-size="10" letter-spacing="0.8" class="mono">CONTRIBUTIONS</text>
+    <text x="14" y="44" fill="#39d353" font-size="20" font-weight="700" class="mono">1,264</text>
+  </g>
+  <g transform="translate(637, 58)">
+    <rect width="208" height="56" rx="7" fill="#161b22" stroke="#21262d"/>
+    <text x="14" y="21" fill="#8b949e" font-size="10" letter-spacing="0.8" class="mono">PUBLIC REPOS</text>
+    <text x="14" y="44" fill="#e6edf3" font-size="20" font-weight="700" class="mono">14</text>
+  </g>
+  <g transform="translate(415, 126)">
+    <rect width="208" height="56" rx="7" fill="#161b22" stroke="#21262d"/>
+    <text x="14" y="21" fill="#8b949e" font-size="10" letter-spacing="0.8" class="mono">ACTIVE DAYS</text>
+    <text x="14" y="44" fill="#e6edf3" font-size="20" font-weight="700" class="mono">36</text>
+  </g>
+  <g transform="translate(637, 126)">
+    <rect width="208" height="56" rx="7" fill="#161b22" stroke="#21262d"/>
+    <text x="14" y="21" fill="#8b949e" font-size="10" letter-spacing="0.8" class="mono">LONGEST STREAK</text>
+    <text x="14" y="44" fill="#e6edf3" font-size="20" font-weight="700" class="mono">13d</text>
+  </g>
+  <g transform="translate(415, 194)">
+    <rect width="208" height="56" rx="7" fill="#161b22" stroke="#21262d"/>
+    <text x="14" y="21" fill="#8b949e" font-size="10" letter-spacing="0.8" class="mono">TOTAL STARS</text>
+    <text x="14" y="44" fill="#e6edf3" font-size="20" font-weight="700" class="mono">2</text>
+  </g>
+  <g transform="translate(637, 194)">
+    <rect width="208" height="56" rx="7" fill="#161b22" stroke="#21262d"/>
+    <text x="14" y="21" fill="#8b949e" font-size="10" letter-spacing="0.8" class="mono">FOLLOWERS</text>
+    <text x="14" y="44" fill="#e6edf3" font-size="20" font-weight="700" class="mono">4</text>
+  </g>
+
+  <!-- Right Bottom: Activity Bar Chart -->
+  <rect x="415" y="264" width="430" height="78" rx="7" fill="#161b22" stroke="#21262d"/>
+  <text x="427" y="279" fill="#8b949e" font-size="10" letter-spacing="0.8" class="mono">ACTIVITY PULSE (LAST 12M)</text>
+  <rect x="427.0" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.00s"/>
+  <rect x="456.6" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.05s"/>
+  <rect x="486.1" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.10s"/>
+  <rect x="515.7" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.15s"/>
+  <rect x="545.3" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.20s"/>
+  <rect x="574.9" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.25s"/>
+  <rect x="604.4" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.30s"/>
+  <rect x="634.0" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.35s"/>
+  <rect x="663.6" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.40s"/>
+  <rect x="693.1" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.45s"/>
+  <rect x="722.7" y="304.0" width="21.6" height="22" rx="2.5" fill="#26a641" class="bar" style="animation-delay:0.50s"/>
+  <rect x="752.3" y="282.0" width="21.6" height="44" rx="2.5" fill="#39d353" class="bar" style="animation-delay:0.55s"/>
+  <rect x="781.9" y="292.0" width="21.6" height="34" rx="2.5" fill="#39d353" class="bar" style="animation-delay:0.60s"/>
+  <rect x="811.4" y="322.0" width="21.6" height="4" rx="2.5" fill="#0e4429" class="bar" style="animation-delay:0.65s"/>
+</svg>
