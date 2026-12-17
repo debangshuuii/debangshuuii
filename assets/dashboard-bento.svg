@@ -34,7 +34,7 @@
   <line x1="24" y1="0.5" x2="180" y2="0.5" stroke="#ff3b30" stroke-opacity="0.6" stroke-width="1.5"/>
   <text x="24" y="30" fill="#a1a1aa" font-size="11" letter-spacing="1.2" class="mono">CONTRIBUTION VELOCITY (12M)</text>
   <rect x="414" y="14" width="102" height="22" rx="11" fill="#18181b" stroke="#27272a"/>
-  <text x="465" y="29" text-anchor="middle" fill="#ff3b30" font-size="10.5" font-weight="700" class="mono">1,264 COMMITS</text>
+  <text x="465" y="29" text-anchor="middle" fill="#ff3b30" font-size="10.5" font-weight="700" class="mono">1,267 COMMITS</text>
 
   <path d="M 24 150 Q 24 150, 42.9 150.0 Q 61.7 150, 80.6 150.0 Q 99.4 150, 118.3 150.0 Q 137.1 150, 155.9 150.0 Q 174.8 150, 193.7 150.0 Q 212.5 150, 231.3 150.0 Q 250.2 150, 269.0 150.0 Q 287.8 150, 306.6 150.0 Q 325.5 150, 344.4 150.0 Q 363.2 150, 382.0 130.7 Q 400.9 111.4, 419.8 92.7 Q 438.6 74, 457.5 84.3 Q 476.3 94.6, 495.1 118.5 T 514 142.3 L 514 156 L 24 156 Z" fill="url(#areaGrad)"/>
   <path d="M 24 150 Q 24 150, 42.9 150.0 Q 61.7 150, 80.6 150.0 Q 99.4 150, 118.3 150.0 Q 137.1 150, 155.9 150.0 Q 174.8 150, 193.7 150.0 Q 212.5 150, 231.3 150.0 Q 250.2 150, 269.0 150.0 Q 287.8 150, 306.6 150.0 Q 325.5 150, 344.4 150.0 Q 363.2 150, 382.0 130.7 Q 400.9 111.4, 419.8 92.7 Q 438.6 74, 457.5 84.3 Q 476.3 94.6, 495.1 118.5 T 514 142.3" fill="none" stroke="#ff3b30" stroke-width="2.6" stroke-linecap="round" filter="url(#glow)" class="drawLine"/>
@@ -48,7 +48,7 @@
     <rect width="136" height="52" rx="9" fill="#18181c" stroke="#27272a"/>
     <line x1="10" y1="0.5" x2="54" y2="0.5" stroke="#ff3b30" stroke-width="1.5"/>
     <text x="12" y="19" fill="#71717a" font-size="9.5" letter-spacing="0.8" class="mono">CONTRIBUTIONS</text>
-    <text x="12" y="41" fill="#ff3b30" font-size="18" font-weight="700" class="sans">1,264</text>
+    <text x="12" y="41" fill="#ff3b30" font-size="18" font-weight="700" class="sans">1,267</text>
   </g>
   <g transform="translate(714, 52)">
     <rect width="136" height="52" rx="9" fill="#18181c" stroke="#27272a"/>
@@ -66,14 +66,14 @@
     <rect width="136" height="52" rx="9" fill="#18181c" stroke="#27272a"/>
     <line x1="10" y1="0.5" x2="54" y2="0.5" stroke="#3f3f46" stroke-width="1.5"/>
     <text x="12" y="19" fill="#71717a" font-size="9.5" letter-spacing="0.8" class="mono">ACTIVE DAYS</text>
-    <text x="12" y="41" fill="#fafafa" font-size="18" font-weight="700" class="sans">36 (2★)</text>
+    <text x="12" y="41" fill="#fafafa" font-size="18" font-weight="700" class="sans">37 (2★)</text>
   </g>
 
   <!-- Card 3 -->
   <rect x="0.5" y="200.5" width="538" height="122" rx="14" fill="#111114" stroke="#27272a"/>
   <text x="24" y="228" fill="#a1a1aa" font-size="11" letter-spacing="1.2" class="mono">LANGUAGE DNA</text>
-  <rect x="24" y="246" width="267" height="10" rx="4" fill="#3178c6"/><rect x="294" y="246" width="129" height="10" rx="4" fill="#f7df1e"/><rect x="426" y="246" width="85" height="10" rx="4" fill="#e34f26"/>
-  <circle cx="29" cy="278" r="4" fill="#3178c6"/><text x="39" y="282" fill="#a1a1aa" font-size="11.5" class="mono">TypeScript <tspan fill="#fafafa">55%</tspan></text><circle cx="153" cy="278" r="4" fill="#f7df1e"/><text x="163" y="282" fill="#a1a1aa" font-size="11.5" class="mono">JavaScript <tspan fill="#fafafa">27%</tspan></text><circle cx="277" cy="278" r="4" fill="#e34f26"/><text x="287" y="282" fill="#a1a1aa" font-size="11.5" class="mono">HTML <tspan fill="#fafafa">18%</tspan></text>
+  <rect x="24" y="246" width="242" height="10" rx="4" fill="#3178c6"/><rect x="269" y="246" width="159" height="10" rx="4" fill="#f7df1e"/><rect x="431" y="246" width="80" height="10" rx="4" fill="#e34f26"/>
+  <circle cx="29" cy="278" r="4" fill="#3178c6"/><text x="39" y="282" fill="#a1a1aa" font-size="11.5" class="mono">TypeScript <tspan fill="#fafafa">50%</tspan></text><circle cx="153" cy="278" r="4" fill="#f7df1e"/><text x="163" y="282" fill="#a1a1aa" font-size="11.5" class="mono">JavaScript <tspan fill="#fafafa">33%</tspan></text><circle cx="277" cy="278" r="4" fill="#e34f26"/><text x="287" y="282" fill="#a1a1aa" font-size="11.5" class="mono">HTML <tspan fill="#fafafa">17%</tspan></text>
 
   <!-- Card 4 -->
   <rect x="550.5" y="200.5" width="329" height="122" rx="14" fill="#111114" stroke="#27272a"/>
